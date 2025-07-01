@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Login & Game</title>
+    <link rel="stylesheet" href="tic.css">
+</head>
+<body>
+
+    <!-- Login/Signup Screen -->
+    <div id="auth-section">
+        <h2>Login / Signup</h2>
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+        <button id="login-btn">Login</button>
+        <button id="signup-btn">Signup</button>
+        <p id="auth-msg"></p>
+    </div>
+
+    <!-- Tic Tac Toe Game Screen -->
+    <div id="game-section" style="display: none;">
+        <button id="toggle-theme">Switch Mode</button>
+
+        <div class="msg-container hide">
+            <p id="msg">Winner !🏆</p>
+            <button id="new-btn">New Game</button>
+        </div>
+
+        <main>
+            <h1>Tic-Tac-Toe</h1>
+            <div class="container">
+                <div class="game">
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                </div>
+            </div>
+
+            <button id="reset-btn">Reset Game</button>
+
+            <!-- History Section -->
+            <div id="user-history"></div>
+            <div id="history-section">
+                <h2>Game History</h2>
+                <ul id="history-list"></ul>
+            </div>
+
+            <button id="logout-btn">Logout</button>
+        </main>
+    </div>
+
+    <script src="tic.js"></script>
+</body>
+</html>
